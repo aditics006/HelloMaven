@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
-    <property name="sun.java.command" value="C:\Users\107B\AppData\Local\Temp\surefire4890800756235711864\surefirebooter-20260622091252614_3.jar C:\Users\107B\AppData\Local\Temp\surefire4890800756235711864 2026-06-22T09-12-52_505-jvmRun1 surefire-20260622091252614_1tmp surefire_0-20260622091252614_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\107B\AppData\Local\Temp\surefire1460504846005914415\surefirebooter-20260622092601237_3.jar C:\Users\107B\AppData\Local\Temp\surefire1460504846005914415 2026-06-22T09-26-01_137-jvmRun1 surefire-20260622092601237_1tmp surefire_0-20260622092601237_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\107B\cs006\HelloMaven\target\test-classes;C:\Users\107B\cs006\HelloMaven\target\classes;C:\Users\107B\.m2\repository\junit\junit\3.8.1\junit-3.8.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\107B\AppData\Local\Temp\surefire4890800756235711864\surefirebooter-20260622091252614_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\107B\AppData\Local\Temp\surefire1460504846005914415\surefirebooter-20260622092601237_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.10+11-LTS-240"/>
